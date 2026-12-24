@@ -76,3 +76,16 @@
 .proposal-note span{display:inline-flex;align-items:center;gap:1em;white-space:nowrap;font-weight:600}
 .proposal-note span::after{content:"";width:1px;height:1em;background:#e6632b}
 @media(max-width:370px){.proposal-note,.proposal-note span{letter-spacing:0;gap:.58em}}
+
+.single .a.warm footer .site-sources{width:100%;min-width:0;color:#eeeae6;font-size:14px;line-height:1.95;letter-spacing:.02em;text-align:left;overflow-wrap:anywhere}
+.single .a.warm footer .site-sources summary{width:fit-content;cursor:pointer;line-height:44px;min-height:44px;margin:4px 0 0;font-weight:500}
+.single .a.warm footer .site-sources summary::marker{color:#ff975c}
+.single .a.warm footer .site-sources summary:hover,.single .a.warm footer .site-sources a:hover{color:#ffac7c}
+.single .a.warm footer .site-sources dl{margin:8px 0 16px}
+.single .a.warm footer .site-sources dl>div{display:grid;grid-template-columns:minmax(10em,22%) 1fr;gap:1.5em;border-top:1px solid #ffffff38;padding:1.35em 0}
+.single .a.warm footer .site-sources dt{font-weight:600;color:#fff}
+.single .a.warm footer .site-sources dd,.single .a.warm footer .site-sources ul{margin:0;padding:0;min-width:0;list-style:none}
+.single .a.warm footer .site-sources dd{max-width:62em}
+.single .a.warm footer .site-sources li{margin:0;padding:.2em 0}
+.single .a.warm footer .site-sources a{text-decoration:underline;text-underline-offset:.23em;text-decoration-color:#ffffff80}
+.single.sp .a.warm footer .site-sources dl>div{grid-template-columns:1fr;gap:.5em}
